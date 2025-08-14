@@ -112,13 +112,8 @@ Miscellaneous: ₹1600
 ---
 
 ## 🖼️ Screenshots
+![Personal finance   saving advisor](https://github.com/user-attachments/assets/963e9a23-7bb6-4872-aab2-179c3fe92aa3)
 
-<img width="1366" height="560" alt="Screenshot (26)" src="https://github.com/user-attachments/assets/68310814-4622-4b80-92ee-14f140a6afcf" />
-<img width="1366" height="410" alt="Screenshot (27)" src="https://github.com/user-attachments/assets/9caba616-5969-43ee-b789-a668dc10a9e5" />
-<img width="1366" height="440" alt="Screenshot (30)" src="https://github.com/user-attachments/assets/b3f90c3e-e3c5-4244-8db9-aae36b7aff95" />
-<img width="1366" height="414" alt="Screenshot (31)" src="https://github.com/user-attachments/assets/f43d27c8-0515-4263-b0c6-c001db598bbb" />
-<img width="1366" height="326" alt="Screenshot (32)" src="https://github.com/user-attachments/assets/6830bdc5-a468-491f-a3e3-598f3ff0bab8" />
-<img width="1366" height="311" alt="Screenshot (33)" src="https://github.com/user-attachments/assets/b83aa8f8-fde0-4483-ace0-064f40e63e78" />
 
 
 ---
